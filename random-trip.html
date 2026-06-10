@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Generator - TravelNest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/icons/favicon.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="assets/icons/logo-192.webp" alt="TravelNest Logo" class="nav-logo-img"></a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="random-trip.html" class="active">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content text-center">
+        <h1 class="page-title fade-in-up">Trip Generator</h1>
+        <p class="subtitle fade-in-up">Can't decide? Let us pick your next adventure based on your preferences!</p>
+        
+        <div class="generator-controls fade-in-up">
+            <select id="type-select" class="input-field">
+                <option value="any">Any Travel Type</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Relaxation">Relaxation</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Nature">Nature</option>
+            </select>
+            <select id="budget-select" class="input-field">
+                <option value="any">Any Budget</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <button id="generate-btn" class="btn primary-btn pulse-anim">Surprise Me!</button>
+        </div>
+
+        <div id="result-card" class="destination-card random-result hidden">
+            <!-- Populated via JS -->
+        </div>
+        <button id="save-wishlist-btn" class="btn outline-btn mt-20 hidden">Save to Wishlist</button>
+        <p id="wishlist-msg" class="form-msg mt-10"></p>
+        
+        <!-- Wishlist Display -->
+        <div class="wishlist-section mt-20 fade-in-up">
+            <h2>Your Wishlist</h2>
+            <ul id="wishlist-ul" class="wishlist-list"></ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="random-trip.html">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Subscribe to our Newsletter</h4>
+                <p>Get the latest travel updates and tips.</p>
+                <form id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn primary-btn">Subscribe</button>
+                </form>
+                <p id="newsletter-msg" class="form-msg"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelNest.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/random.js"></script>
+</body>
+</html>

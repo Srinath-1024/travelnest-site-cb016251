@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Budget Planner - TravelNest</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/icons/favicon.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="assets/icons/logo-192.webp" alt="TravelNest Logo" class="nav-logo-img"></a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html" class="active">Budget Planner</a>
+                <a href="random-trip.html">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <h1 class="page-title fade-in-up">Trip Budget Planner</h1>
+        <div class="split-layout fade-in-up">
+            <!-- Planner Form -->
+            <div class="form-container card">
+                <form id="budget-form">
+                    <div class="form-group">
+                        <label for="budget-dest">Destination</label>
+                        <select id="budget-dest" class="input-field" required>
+                            <option value="">Select a destination</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget-days">Number of Days</label>
+                        <input type="number" id="budget-days" class="input-field" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="daily-budget">Daily Budget Level</label>
+                        <select id="daily-budget" class="input-field" required>
+                            <option value="">Select budget range</option>
+                            <option value="50">$0 - $100</option>
+                            <option value="300">$100 - $500</option>
+                            <option value="750">$500 - $1000</option>
+                            <option value="3000">$1000 - $5000</option>
+                            <option value="5000">$5000+</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn primary-btn w-100">Calculate Budget</button>
+                </form>
+                <button id="save-budget-btn" class="btn outline-btn w-100 mt-10 hidden">Save Budget</button>
+                <p id="save-msg" class="form-msg mt-10"></p>
+            </div>
+            
+            <!-- Result Display -->
+            <div class="result-container card center-text">
+                <h2>Total Estimated Cost</h2>
+                <div class="counter-box">
+                    $<span id="total-cost-display">0</span>
+                </div>
+                <h3 id="budget-status" class="status-label">Status: N/A</h3>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <p class="small-text mt-10">Status is based on cost thresholds (Low, Moderate, Luxury).</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="random-trip.html">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Subscribe to our Newsletter</h4>
+                <p>Get the latest travel updates and tips.</p>
+                <form id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn primary-btn">Subscribe</button>
+                </form>
+                <p id="newsletter-msg" class="form-msg"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelNest.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/budget.js"></script>
+</body>
+</html>

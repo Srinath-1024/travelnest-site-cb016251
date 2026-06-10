@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelNest - Your Ultimate Travel Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" href="assets/icons/favicon.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="assets/icons/logo-192.webp" alt="TravelNest Logo" class="nav-logo-img"></a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="random-trip.html">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-grid">
+                <div class="hero-text fade-in-left">
+                    <h1 id="hero-quote">"The world is a book and those who do not travel read only one page."</h1>
+                    <p>Discover breathtaking destinations, plan your trips effectively, and find the inspiration you need for your next adventure.</p>
+                    <a href="destinations.html" class="btn primary-btn pulse-anim">Explore Now</a>
+                </div>
+                <div class="hero-image fade-in-right">
+                    <img id="hero-img" src="assets/images/hero.webp" alt="Beautiful Travel Destination">
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination of the Day -->
+        <section class="dod-section reveal-on-scroll">
+            <div class="container center-text">
+                <h2>Destination of the Day</h2>
+                <div class="dod-card" id="dod-card">
+                    <img id="dod-img" src="" alt="Destination of the Day">
+                    <div class="dod-info">
+                        <h3 id="dod-title">Loading...</h3>
+                        <p id="dod-desc">Discovering today's top pick for your next journey.</p>
+                        <a href="destinations.html" class="btn outline-btn">View More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="random-trip.html">Surprise Me</a>
+                <a href="mood.html">Travel Mood</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Subscribe to our Newsletter</h4>
+                <p>Get the latest travel updates and tips.</p>
+                <form id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn primary-btn">Subscribe</button>
+                </form>
+                <p id="newsletter-msg" class="form-msg"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelNest.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
